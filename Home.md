@@ -1,3 +1,3 @@
 # Comparativo 
 
-![teste](https://photos.app.goo.gl/oqtzq8dxETM1juTp7)
+![teste](https://github.com/rafarocha/straussen/blob/main/img/naive-jvm-r10.png)
